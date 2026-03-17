@@ -1,0 +1,12 @@
+[
+    {
+        "nombre": "Corte Caballero",
+        "precio": 9999,
+        "descripcion": "Corte clásico o degradado con terminación a navaja."
+    },
+    {
+        "nombre": "Barba Premium",
+        "precio": 3500,
+        "descripcion": "Perfilado, toalla caliente y aceites hidratantes."
+    }
+]
